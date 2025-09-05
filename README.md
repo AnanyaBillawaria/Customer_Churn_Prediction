@@ -30,6 +30,3 @@ This project analyzes bank customer data to predict churn using machine learning
 - SMOTE / class balancing to improve recall for churners.  
 - Try advanced models (XGBoost, LightGBM).  
 
-
-- Git/GitHub
-
